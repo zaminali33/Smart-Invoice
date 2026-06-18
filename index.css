@@ -1,0 +1,376 @@
+/* Premium Modern Palette & Typography */
+:root {
+    --brand-clr: #4f46e5;
+    --brand-hover: #4338ca;
+    --brand-light: #f5f3ff; /* Soft tint background for items bar */
+    --brand-border: #ddd6fe;
+    --bg-dark: #0f172a;
+    --text-main: #1e293b;
+    --text-soft: #64748b;
+    --border-clr: #e2e8f0;
+    --surface: #ffffff;
+    --danger: #ef4444;
+    --danger-hover: #dc2626;
+    --success: #10b981;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #f1f5f9 0%, #e2e8f0 100%);
+    color: var(--text-main);
+    padding: 50px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Main App Shell Layout */
+.invoice-wrapper {
+    background: var(--surface);
+    width: 100%;
+    max-width: 850px;
+    border-radius: 24px;
+    padding: 40px;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.7);
+}
+
+/* Header UI Styling */
+.bill-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding-bottom: 30px;
+    border-bottom: 2px dashed var(--border-clr);
+}
+
+.brand-side {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Centered Premium Header Layout */
+.brand-side {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Pure header ko proper center alignment dene ke liye */
+    text-align: center;
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.brand-text-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Elegant Tech Emblem (SI) */
+.corporate-logo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.logo-badge {
+    background: #0f172a; /* Sophisticated Dark Slate */
+    color: #ffffff;
+    font-size: 1.6rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    padding: 10px 24px;
+    border-radius: 50px; /* Pill shaped professional badge */
+    border: 2px solid var(--brand-clr);
+    box-shadow: 0 4px 10px rgba(79, 70, 229, 0.15);
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+}
+
+.logo-divider {
+    width: 40px;
+    height: 3px;
+    background-color: var(--brand-clr);
+    margin-top: 12px;
+    border-radius: 2px;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+}
+
+/* Responsive adjust */
+@media (max-width: 768px) {
+    .brand-side {
+        align-items: center;
+    }
+}
+
+.brand-side h1 {
+    font-size: 2.4rem;
+    font-weight: 800;
+    letter-spacing: -1.5px;
+    color: var(--bg-dark);
+}
+
+.subtitle {
+    color: var(--text-soft);
+    font-size: 0.95rem;
+    font-weight: 500;
+    margin-top: -2px;
+}
+
+.meta-side {
+    text-align: right;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+.meta-badge {
+    background-color: #e0f2fe;
+    color: #0369a1;
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 5px 12px;
+    border-radius: 30px;
+    display: inline-block;
+    margin-bottom: 8px;
+    letter-spacing: 0.75px;
+}
+
+/* Upgraded Highlighted Item Details Bar */
+.control-card {
+    background: var(--brand-light);
+    border: 1px solid var(--brand-border);
+    border-radius: 16px;
+    padding: 26px;
+    margin: 35px 0;
+}
+
+.control-card h2 {
+    font-size: 1.15rem;
+    margin-bottom: 18px;
+    color: var(--bg-dark);
+    font-weight: 700;
+}
+
+/* Responsive Form Fields Grid Layout */
+.form-responsive-grid {
+    display: grid;
+    grid-template-columns: 2.5fr 1fr 1fr 1fr;
+    gap: 16px;
+    align-items: flex-end;
+}
+
+.input-field {
+    display: flex;
+    flex-direction: column;
+}
+
+.input-field label {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--text-soft);
+    margin-bottom: 8px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+input {
+    padding: 12px 14px;
+    border: 1px solid var(--border-clr);
+    border-radius: 10px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    outline: none;
+    transition: all 0.2s ease;
+    background: #ffffff;
+    color: var(--text-main);
+}
+
+input:focus {
+    border-color: var(--brand-clr);
+    box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.12);
+}
+
+/* Action Interactive Elements Buttons */
+.btn-add {
+    background: var(--brand-clr);
+    color: white;
+    border: none;
+    padding: 13.5px;
+    border-radius: 10px;
+    font-weight: 700;
+    cursor: pointer;
+    font-size: 0.95rem;
+    transition: background 0.2s, transform 0.1s;
+}
+
+.btn-add:hover { background: var(--brand-hover); }
+.btn-add:active { transform: scale(0.98); }
+
+.btn-delete-row {
+    background: transparent;
+    color: var(--danger);
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.85rem;
+}
+
+.btn-delete-row:hover { color: var(--danger-hover); }
+
+.btn-clear {
+    background: #fff;
+    color: var(--danger);
+    border: 1px solid #fee2e2;
+    padding: 12px 24px;
+    border-radius: 10px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.btn-clear:hover { background: #fef2f2; }
+
+.btn-print {
+    background: var(--success);
+    color: white;
+    border: none;
+    padding: 12px 32px;
+    border-radius: 10px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 4px 14px rgba(16, 185, 129, 0.2);
+    transition: all 0.2s;
+}
+
+.btn-print:hover { transform: translateY(-1px); box-shadow: 0 6px 20px rgba(16, 185, 129, 0.3); }
+
+/* Table Elements Component UI */
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 16px;
+    text-align: left;
+    border-bottom: 1px solid var(--border-clr);
+    font-size: 0.95rem;
+}
+
+th {
+    background: #f8fafc;
+    color: var(--text-soft);
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    letter-spacing: 0.75px;
+}
+
+.text-right { text-align: right; }
+.text-center { text-align: center; }
+
+.empty-message {
+    text-align: center;
+    padding: 35px;
+    color: var(--text-soft);
+    font-style: italic;
+    font-size: 0.9rem;
+}
+
+/* Beautiful Sophisticated Grand Total Calculations Block */
+.invoice-summary {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin-top: 35px;
+}
+
+.totals-box {
+    grid-column: 2;
+}
+
+.summary-line {
+    display: flex;
+    justify-content: space-between;
+    padding: 9px 0;
+    font-size: 0.95rem;
+}
+
+.summary-line .lbl { color: var(--text-soft); font-weight: 500; }
+.summary-line .val { font-weight: 600; color: var(--bg-dark); }
+
+.divider {
+    border-top: 1px solid var(--border-clr);
+    margin: 10px 0;
+}
+
+/* Fixed Aesthetic Grand Total Representation Elements */
+.grand-total {
+    font-size: 1.3rem;
+    padding: 4px 0;
+}
+
+.grand-total .lbl { 
+    color: var(--bg-dark); 
+    font-weight: 800; 
+}
+
+.grand-total .val-total { 
+    color: var(--brand-clr); 
+    font-weight: 800;
+}
+
+.invoice-actions {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border-clr);
+}
+
+/* Fluid Media Viewports Queries Definitions */
+@media (max-width: 768px) {
+    .form-responsive-grid { grid-template-columns: 1fr; gap: 14px; }
+    .invoice-summary { grid-template-columns: 1fr; }
+    .totals-box { grid-column: 1; }
+    .invoice-wrapper { padding: 25px; }
+    .bill-header { flex-direction: column; align-items: center; text-align: center; }
+    .meta-side { text-align: center; margin-top: 10px; }
+}
+
+/* Clean Viewport Printing Specifications */
+@media print {
+    body { background: white !important; padding: 0; }
+    .invoice-wrapper { border: none; box-shadow: none; padding: 0; max-width: 100%; }
+    .no-print { display: none !important; }
+}
+/* Website ke top par naam ko premium look dene ke liye css */
+.developer-tag {
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: #4f46e5; /* Aapka brand indigo color */
+    background: #f5f3ff;
+    padding: 4px 12px;
+    border-radius: 20px;
+    display: inline-block;
+    margin-bottom: 8px;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}

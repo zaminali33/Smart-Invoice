@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Invoice - By Zamin</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <div class="invoice-wrapper">
+        <header class="bill-header">
+            <div class="brand-side">
+                <div class="brand-icon"></div>
+                <div>
+                    <div class="developer-tag">Designed & Developed by Zamin Ali</div>
+                    <h1>Smart Invoice</h1>
+                    <p class="subtitle">A Digital Bill Generator</p>
+                </div>
+            </div>
+            <div class="meta-side">
+                <div class="meta-badge">DIGITAL RECEIPT</div>
+                <p><strong>Date:</strong> <span id="current-date">--/--/----</span></p>
+                <p><strong>Invoice No:</strong> #0804</p>
+            </div>
+        </header>
+
+        <section class="control-card no-print">
+            <h2>🛒 Item Details</h2>
+            <div class="form-responsive-grid">
+                <div class="input-field">
+                    <label>Item Name / Description</label>
+                    <input type="text" id="item-name" placeholder="e.g., Wireless Mouse">
+                </div>
+                <div class="input-field">
+                    <label>Unit Price (Rs.)</label>
+                    <input type="number" id="item-price" placeholder="e.g., 1200">
+                </div>
+                <div class="input-field">
+                    <label>Quantity</label>
+                    <input type="number" id="item-qty" value="1" min="1">
+                </div>
+                <div class="input-field btn-wrapper">
+                    <button id="add-item-btn" class="btn-add">+ Add Item</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="invoice-body">
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Item Description</th>
+                            <th class="text-right">Unit Price</th>
+                            <th class="text-center">Quantity</th>
+                            <th class="text-right">Total Amount</th>
+                            <th class="text-center no-print">Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="invoice-rows">
+                        </tbody>
+                </table>
+            </div>
+            
+            <div id="empty-state" class="empty-message">
+                No items added to the cart yet. Use the form above to start billing!
+            </div>
+        </section>
+
+        <section class="invoice-summary">
+            <div class="spacer-block"></div>
+            <div class="totals-box">
+                <div class="summary-line">
+                    <span class="lbl">Subtotal</span>
+                    <span id="bill-subtotal" class="val">Rs. 0</span>
+                </div>
+                <div class="summary-line">
+                    <span class="lbl">Sales Tax / GST (5%)</span>
+                    <span id="bill-tax" class="val">Rs. 0</span>
+                </div>
+                <div class="divider"></div>
+                <div class="summary-line grand-total">
+                    <span class="lbl">Grand Total</span>
+                    <span id="bill-total" class="val-total">Rs. 0</span>
+                </div>
+            </div>
+        </section>
+
+        <footer class="invoice-actions no-print">
+            <button id="clear-btn" class="btn-clear">🗑 *Clear Cart*</button>
+            <button id="print-btn" class="btn-print">🖨 *Download Invoice*</button>
+        </footer>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
